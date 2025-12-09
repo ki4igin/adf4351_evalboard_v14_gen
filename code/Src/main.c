@@ -24,11 +24,11 @@ int main(void)
     MX_GPIO_Init();
     MX_SPI1_Init();
     uint32_t r[] = {
-        0x400000,
-        0x8011,
+        0x330010,
+        0x8029,
         0x4E02,
         0x4B3,
-        0xDC803C,
+        0xEC803C,
         0x580005,
     };
 
@@ -48,6 +48,10 @@ int main(void)
     }
     HAL_Delay(1000);
 
+    for (uint32_t i = 0; i < 6; i++) {
+        ad4351_write_reg(r[i]);
+    }
+    HAL_Delay(1000);
     /* Infinite loop */
     while (1) {
         HAL_Delay(100);
