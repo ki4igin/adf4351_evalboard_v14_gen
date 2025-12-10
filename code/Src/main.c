@@ -23,12 +23,21 @@ int main(void)
     /* Initialize all configured peripherals */
     MX_GPIO_Init();
     MX_SPI1_Init();
+    // uint32_t r[] = {
+    //     0x330010,
+    //     0x8029,
+    //     0x4E02,
+    //     0x4B3,
+    //     0xEC8024,
+    //     0x580005,
+    // };
+
     uint32_t r[] = {
-        0x330010,
-        0x8029,
-        0x4E02,
+        0x5000000,
+        0x8011,
+        0x64E42,
         0x4B3,
-        0xEC803C,
+        0xE0A024,
         0x580005,
     };
 
